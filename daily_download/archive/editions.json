@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-11-21",
+    "title": "Amazon reports a Chinese-nexus actor's Cairn AI agents, given only the goal 'obtain shell access', found and exploited a zero-day in an open-source application on their own.",
+    "findings": 13,
+    "brief": 6
+  },
+  {
     "date": "2026-11-18",
     "title": "Two malicious versions of Microsoft's agent-framework PyPI package (1.26.1 and 1.26.2) stole cloud, CI and Azure managed-identity credentials on every Python start; if you installed either, rotate everything reachable from that environment.",
     "findings": 8,
