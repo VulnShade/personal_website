@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'sha256-er/R8fLKw+guc+b2OwRnasdYmYFAkmPl0AyGx0vpHWQ=' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; script-src 'sha256-0RkCFBpBY1RzommdmKgF4uUsyYqZt9mP1wZc7C29pE0='; img-src data:; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'sha256-KAbcoAmQUsF1NZ1ozWdqk/eCZ6eTqudC9nNJByCxn5o=' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; script-src 'sha256-ngAw0PbXp7/WaGSTLpSSXzFndufvzmrr9KDqgb9br7Q='; img-src data:; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
 <meta name="theme-color" content="#0A0D12">
 <title>The Daily Download · 2026-11-13</title>
@@ -379,15 +379,31 @@ details.warnings ul { margin: 10px 0 0; padding-left: 18px; color: var(--text-fa
   th, td { padding: 7px 6px; }
   td:last-child { white-space: nowrap; }
 }
+/* ---------- Corner shortcuts: back to top / home ---------- */
+.page-jump {
+  position: fixed; z-index: 30;
+  right: max(16px, env(safe-area-inset-right)); bottom: max(16px, env(safe-area-inset-bottom));
+  display: flex; gap: 4px; padding: 4px;
+  background: rgba(14, 19, 25, 0.94); border: 1px solid var(--line); border-radius: 999px;
+  backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
+  transition: opacity .2s ease, transform .2s ease, visibility .2s;
+}
+.page-jump--ready:not(.page-jump--visible) { opacity: 0; visibility: hidden; transform: translateY(8px); }
+.page-jump__link {
+  display: inline-flex; align-items: center; min-height: 40px; padding: 0 14px; border-radius: 999px;
+  font-family: var(--font-mono); font-size: 13px; color: var(--text-muted);
+}
+.page-jump__link:hover { color: var(--on-accent); background: var(--accent); }
 @media (min-width: 721px) { .subbar-label { display: none; } }
 @media (hover: none) { a.exec-item:hover, .brief-list li:hover, .archive-row:hover { background: none; } }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   .cursor { animation: none; }
   .card { transition: none; }
+  .page-jump { transition: none; }
 }
 @media print {
-  .site-header, .subbar, .tools { display: none; }
+  .site-header, .subbar, .tools, .page-jump { display: none; }
   body { background: #fff; color: #000; }
   details.more { display: block; }
 }
@@ -532,6 +548,7 @@ details.warnings ul { margin: 10px 0 0; padding-left: 18px; color: var(--text-fa
   <details class="more"><summary>Details</summary><dl><dt>Relevance score</dt><dd>38/100 — topics: supply_chain, systemic +27; category incidents +2; established source +5; source priority +2; recent +2</dd></dl></details>
 </article></div></section><section class="section" id="sec-brief"><div class="section-head"><p class="eyebrow">// briefly noted</p><h2 class="section-title">Briefly noted<small>3</small></h2></div><ul class="brief-list"><li class="brief" id="C013" data-priority="low"><span class="tag">#ai-engineering</span><div><b>Jensen Huang steps down as NVIDIA CEO; CFO Colette Kress is interim CEO</b> <span class="brief-text">NVIDIA announced the change on November 12 without giving a reason; reported causes in press coverage are unconfirmed.</span> <a href="https://latent.space/p/ainews-jensen-huang-resigns-after-33-years-leading-nvidia/" target="_blank" rel="noopener noreferrer">Latent Space</a></div></li><li class="brief" id="C016" data-priority="low"><span class="tag">#ai-engineering</span><div><b>llama.cpp and ggml reach v1.0.0 with a stable, semantically versioned C API</b> <span class="brief-text">Breaking API or ABI changes will now bump the major version, and ggml backends can be built as dynamically loaded libraries.</span> <a href="https://huggingface.co/blog/ggml-org/llama-cpp-v1" target="_blank" rel="noopener noreferrer">Hugging Face Blog</a></div></li><li class="brief" id="C005" data-priority="low"><span class="tag">#ai-security</span><div><b>Preprint: recurrent state in latent-state LLMs can leak private prompt context</b> <span class="brief-text">Probing or physically observing a model&#x27;s fixed-size recurrent state can expose private facts and instructions without seeing the text or responses.</span> <a href="https://arxiv.org/abs/2611.16048" target="_blank" rel="noopener noreferrer">arXiv cs.CR (AI-security papers only)</a></div></li></ul></section><section class="footer-notes"><p class="analyst-note"><b>Analyst note.</b> Excluded vendor and partner marketing (Google Organization Policy, SentinelOne with Google SecOps, Wiz ASPM, OpenAI with Amplitude), a LangChain explainer on eval-driven development, and a Latent Space founder profile. All 56 sources healthy.</p><details class="health"><summary>Source health: 56/56 sources OK</summary><div class="table-wrap"><table><thead><tr><th>Source</th><th>Status</th><th>Items</th><th>Last success</th></tr></thead><tbody><tr><td>AWS Security Blog</td><td><span class="st st-ok">ok</span></td><td>20</td><td>Nov 13, 09:58</td></tr><tr><td>AWS Security Bulletins</td><td><span class="st st-ok">ok</span></td><td>44</td><td>Nov 13, 09:58</td></tr><tr><td>Anthropic Engineering</td><td><span class="st st-ok">ok</span></td><td>24</td><td>Nov 13, 09:58</td></tr><tr><td>Anthropic News</td><td><span class="st st-ok">ok</span></td><td>22</td><td>Nov 13, 09:58</td></tr><tr><td>Anthropic Research</td><td><span class="st st-ok">ok</span></td><td>23</td><td>Nov 13, 09:58</td></tr><tr><td>Aqua Security Blog</td><td><span class="st st-ok">ok</span></td><td>10</td><td>Nov 13, 09:58</td></tr><tr><td>Artificial Analysis</td><td><span class="st st-ok">ok</span></td><td>12</td><td>Nov 13, 09:58</td></tr><tr><td>BleepingComputer</td><td><span class="st st-ok">ok</span></td><td>15</td><td>Nov 13, 09:58</td></tr><tr><td>CISA Cybersecurity Advisories</td><td><span class="st st-ok">ok</span></td><td>14</td><td>Nov 13, 09:58</td></tr><tr><td>CISA Known Exploited Vulnerabilities</td><td><span class="st st-ok">ok</span></td><td>34</td><td>Nov 13, 09:58</td></tr><tr><td>CISA News (incl. Secure by Design)</td><td><span class="st st-ok">ok</span></td><td>10</td><td>Nov 13, 09:58</td></tr><tr><td>Claude Code Releases</td><td><span class="st st-empty">empty</span></td><td>0</td><td>Nov 13, 09:58</td></tr><tr><td>Cloudflare Blog (security)</td><td><span class="st st-ok">ok</span></td><td>20</td><td>Nov 13, 09:58</td></tr><tr><td>Datadog Security Labs</td><td><span class="st st-ok">ok</span></td><td>30</td><td>Nov 13, 09:58</td></tr><tr><td>Embrace The Red (Johann Rehberger)</td><td><span class="st st-ok">ok</span></td><td>231</td><td>Nov 13, 09:58</td></tr><tr><td>GKE Security Bulletins</td><td><span class="st st-ok">ok</span></td><td>30</td><td>Nov 13, 09:58</td></tr><tr><td>GitHub Advisories (Go ecosystem)</td><td><span class="st st-ok">ok</span></td><td>5</td><td>Nov 13, 09:58</td></tr><tr><td>GitHub Advisory Database (critical/high)</td><td><span class="st st-ok">ok</span></td><td>9</td><td>Nov 13, 09:58</td></tr><tr><td>GitHub Security Lab</td><td><span class="st st-ok">ok</span></td><td>10</td><td>Nov 13, 09:58</td></tr><tr><td>Go Releases (golang/go tags)</td><td><span class="st st-ok">ok</span></td><td>10</td><td>Nov 13, 09:58</td></tr><tr><td>Go Vulnerability Database</td><td><span class="st st-empty">empty</span></td><td>0</td><td>Nov 13, 09:58</td></tr><tr><td>Google Cloud Blog (identity &amp; security)</td><td><span class="st st-ok">ok</span></td><td>20</td><td>Nov 13, 09:58</td></tr><tr><td>Google Cloud Security Bulletins</td><td><span class="st st-ok">ok</span></td><td>30</td><td>Nov 13, 09:58</td></tr><tr><td>Google DeepMind Blog</td><td><span class="st st-ok">ok</span></td><td>100</td><td>Nov 13, 09:58</td></tr><tr><td>Google Online Security Blog</td><td><span class="st st-ok">ok</span></td><td>25</td><td>Nov 13, 09:58</td></tr><tr><td>Google Project Zero</td><td><span class="st st-ok">ok</span></td><td>10</td><td>Nov 13, 09:58</td></tr><tr><td>Google Threat Intelligence (Mandiant)</td><td><span class="st st-ok">ok</span></td><td>20</td><td>Nov 13, 09:58</td></tr><tr><td>Hugging Face Blog</td><td><span class="st st-ok">ok</span></td><td>400</td><td>Nov 13, 09:58</td></tr><tr><td>Hugging Face Daily Papers</td><td><span class="st st-ok">ok</span></td><td>14</td><td>Nov 13, 09:58</td></tr><tr><td>Krebs on Security</td><td><span class="st st-ok">ok</span></td><td>10</td><td>Nov 13, 09:58</td></tr><tr><td>Kubernetes Blog</td><td><span class="st st-ok">ok</span></td><td>50</td><td>Nov 13, 09:58</td></tr><tr><td>Kubernetes Official CVE Feed</td><td><span class="st st-ok">ok</span></td><td>95</td><td>Nov 13, 09:58</td></tr><tr><td>LangChain Blog</td><td><span class="st st-ok">ok</span></td><td>99</td><td>Nov 13, 09:58</td></tr><tr><td>LangGraph Releases</td><td><span class="st st-empty">empty</span></td><td>0</td><td>Nov 13, 09:58</td></tr><tr><td>Latent Space</td><td><span class="st st-ok">ok</span></td><td>20</td><td>Nov 13, 09:58</td></tr><tr><td>MCP Specification Releases</td><td><span class="st st-ok">ok</span></td><td>6</td><td>Nov 13, 09:58</td></tr><tr><td>METR</td><td><span class="st st-ok">ok</span></td><td>102</td><td>Nov 13, 09:58</td></tr><tr><td>MITRE ATLAS (data releases)</td><td><span class="st st-ok">ok</span></td><td>10</td><td>Nov 13, 09:58</td></tr><tr><td>Meta AI Blog</td><td><span class="st st-ok">ok</span></td><td>5</td><td>Nov 13, 09:58</td></tr><tr><td>Model Context Protocol Blog</td><td><span class="st st-ok">ok</span></td><td>29</td><td>Nov 13, 09:58</td></tr><tr><td>Mozilla Security Blog (incl. root store / PKI)</td><td><span class="st st-ok">ok</span></td><td>10</td><td>Nov 13, 09:58</td></tr><tr><td>OWASP GenAI Security Project</td><td><span class="st st-ok">ok</span></td><td>10</td><td>Nov 13, 09:58</td></tr><tr><td>OpenAI Agents SDK Releases</td><td><span class="st st-ok">ok</span></td><td>3</td><td>Nov 13, 09:58</td></tr><tr><td>OpenAI Codex CLI Releases</td><td><span class="st st-empty">empty</span></td><td>0</td><td>Nov 13, 09:58</td></tr><tr><td>OpenAI News &amp; Research</td><td><span class="st st-ok">ok</span></td><td>400</td><td>Nov 13, 09:58</td></tr><tr><td>OpenSSF Blog</td><td><span class="st st-ok">ok</span></td><td>10</td><td>Nov 13, 09:58</td></tr><tr><td>PortSwigger Research</td><td><span class="st st-ok">ok</span></td><td>40</td><td>Nov 13, 09:58</td></tr><tr><td>Qwen (open-weight models)</td><td><span class="st st-ok">ok</span></td><td>44</td><td>Nov 13, 09:58</td></tr><tr><td>Simon Willison</td><td><span class="st st-ok">ok</span></td><td>15</td><td>Nov 13, 09:58</td></tr><tr><td>Snyk Labs</td><td><span class="st st-ok">ok</span></td><td>5</td><td>Nov 13, 09:58</td></tr><tr><td>The Go Blog</td><td><span class="st st-ok">ok</span></td><td>10</td><td>Nov 13, 09:58</td></tr><tr><td>The Record</td><td><span class="st st-ok">ok</span></td><td>5</td><td>Nov 13, 09:58</td></tr><tr><td>Trail of Bits</td><td><span class="st st-ok">ok</span></td><td>20</td><td>Nov 13, 09:58</td></tr><tr><td>Wiz Blog &amp; Research</td><td><span class="st st-ok">ok</span></td><td>400</td><td>Nov 13, 09:58</td></tr><tr><td>arXiv cs.CR (AI-security papers only)</td><td><span class="st st-ok">ok</span></td><td>44</td><td>Nov 13, 09:58</td></tr><tr><td>vLLM Releases</td><td><span class="st st-ok">ok</span></td><td>3</td><td>Nov 13, 09:58</td></tr></tbody></table></div></details></section></div></main>
 <footer class="site-footer"><div class="container"><span>© 2026 Michael Martire</span><div class="footer-key"><span>pgp: 3663 1574 34A4 6C1E 93BA DFD8 79B2 B4F7 0256 5E3D</span><a class="footer-key__link" href="../../pgp.asc" download="michael-martire-pgp.asc">download public key ↓</a></div></div></footer>
+<nav class="page-jump" aria-label="Page shortcuts"><a class="page-jump__link" href="#top">&uarr; top</a><a class="page-jump__link" href="../../">home</a></nav>
 <script>(function () {
   "use strict";
 
@@ -570,6 +587,16 @@ details.warnings ul { margin: 10px 0 0; padding-left: 18px; color: var(--text-fa
       var onWide = function () { if (wide.matches) { setMenu(false); } };
       if (wide.addEventListener) { wide.addEventListener("change", onWide); } else if (wide.addListener) { wide.addListener(onWide); }
     }
+  }
+
+  // Corner shortcuts (top / home): hidden near the top of the page, shown once the reader scrolls down.
+  // Without JS they simply stay visible.
+  var jump = document.querySelector(".page-jump");
+  if (jump) {
+    jump.classList.add("page-jump--ready");
+    var onScroll = function () { jump.classList.toggle("page-jump--visible", window.scrollY > 480); };
+    window.addEventListener("scroll", onScroll, { passive: true });
+    onScroll();
   }
 
   // Highlight the section currently in view.
