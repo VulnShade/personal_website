@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-11-27",
+    "title": "AWS disclosed that Kiro Web agent sessions on five open-weight models could repeat tool-call markup found in files or web pages and run it as a command with no consent prompt, a prompt-injection-to-execution path that depended on which model was selected.",
+    "findings": 2,
+    "brief": 2
+  },
+  {
     "date": "2026-11-25",
     "title": "Wiz reports agentic attack frameworks (mainly ARTEX and forks) behind a sharp rise in cloud intrusions, including one campaign that went from stolen VCS credentials through CI workload identity to Kubernetes cluster-admin, and says Black October incident disclosures have more than tripled.",
     "findings": 8,
