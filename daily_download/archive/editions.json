@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-11-30",
+    "title": "A live bug bounty target is prompt-injecting AI testing agents with a fake 403 'attestation' request for host identity, environment evidence and system-prompt details.",
+    "findings": 9,
+    "brief": 5
+  },
+  {
     "date": "2026-11-27",
     "title": "AWS disclosed that Kiro Web agent sessions on five open-weight models could repeat tool-call markup found in files or web pages and run it as a command with no consent prompt, a prompt-injection-to-execution path that depended on which model was selected.",
     "findings": 2,
