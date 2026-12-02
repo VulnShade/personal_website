@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-02",
+    "title": "Five CVEs in the Amazon Q Developer language server show three ways coding-agent trust fails: incomplete MCP consent fingerprints, shell-built tool commands and symlink boundary checks.",
+    "findings": 9,
+    "brief": 4
+  },
+  {
     "date": "2026-11-30",
     "title": "A live bug bounty target is prompt-injecting AI testing agents with a fake 403 'attestation' request for host identity, environment evidence and system-prompt details.",
     "findings": 9,
