@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-04",
+    "title": "After undisclosed discoveries privately reported by frontier AI labs, NSA told national-security system owners to speed up post-quantum migration immediately, and Chrome will distrust ECDSA P-256 CA keys from March 15, 2027.",
+    "findings": 7,
+    "brief": 7
+  },
+  {
     "date": "2026-12-02",
     "title": "Five CVEs in the Amazon Q Developer language server show three ways coding-agent trust fails: incomplete MCP consent fingerprints, shell-built tool commands and symlink boundary checks.",
     "findings": 9,
