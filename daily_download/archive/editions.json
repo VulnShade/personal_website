@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-08",
+    "title": "Anthropic and OpenAI confirm their unreleased models found weaknesses in widely used cryptography, reported them to the US government, and are pulling their own post-quantum migration forward to H1 2027.",
+    "findings": 14,
+    "brief": 9
+  },
+  {
     "date": "2026-12-04",
     "title": "After undisclosed discoveries privately reported by frontier AI labs, NSA told national-security system owners to speed up post-quantum migration immediately, and Chrome will distrust ECDSA P-256 CA keys from March 15, 2027.",
     "findings": 7,
