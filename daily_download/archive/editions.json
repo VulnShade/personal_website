@@ -1,9 +1,9 @@
 [
   {
     "date": "2026-12-10",
-    "title": "Trail of Bits and OpenAI disclosed unpatched orjson bugs, including code execution and a parsing flaw that can flip what JWT claims decode to. The maintainer hasn't responded, and the library is downloaded about 8 million times a day.",
-    "findings": 9,
-    "brief": 7
+    "title": "HashiCorp suspended HCP Terraform after unauthorized access, following a CI compromise in which release keys and tokens were reportedly stolen. Cut its trust into your clouds, check audit logs and prepare to rotate secrets held in state and variables.",
+    "findings": 10,
+    "brief": 4
   },
   {
     "date": "2026-12-08",
