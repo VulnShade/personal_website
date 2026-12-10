@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-10",
+    "title": "Trail of Bits and OpenAI disclosed unpatched orjson bugs, including code execution and a parsing flaw that can flip what JWT claims decode to. The maintainer hasn't responded, and the library is downloaded about 8 million times a day.",
+    "findings": 9,
+    "brief": 7
+  },
+  {
     "date": "2026-12-08",
     "title": "Anthropic and OpenAI confirm their unreleased models found weaknesses in widely used cryptography, reported them to the US government, and are pulling their own post-quantum migration forward to H1 2027.",
     "findings": 14,
